@@ -392,7 +392,7 @@ body::before {
     color: #ffd700;
 }
 
-.inmate-name {
+.sinner-name {
     padding: 8px 16px;
     border-radius: 20px;
     font-size: 1rem;
@@ -418,6 +418,8 @@ body::before {
     opacity: 0;
     transform: translateX(-50%) translateY(20px);
     transition: all 0.8s ease-out;
+    white-space: pre-wrap;
+    word-break: break-word;
 }
 
 .floating-text {
