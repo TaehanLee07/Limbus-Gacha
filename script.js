@@ -86,6 +86,20 @@ const identities = [
         isWalpurgis: false,
         spawnDialog: "여전히도, 참으로 북적스런 공간이 아닐 수 없구료… 하아,\n동료들은 어찌 나를 방 안에 내버려두질 않는 것인지."
     },
+    { 
+        name: "[ N사 E.G.O::흉탄 ] 이상",
+        image: "images/Yi Sang/N상.png",
+        grade:3,
+        isWalpurgis: false,
+        spawnDialog: "친우의 피로 점철한 넝마를 보고 손가락질하는가. 어리석은 자들이로다. 지상 최고의 비극은 오직 나만이 통감할 수 있는 것을."
+    },
+    { 
+        name: "[ 흑수 - 오 필두 ] 이상",
+        image: "images/Yi Sang/흑상.png",
+        grade:3,
+        isWalpurgis: false,
+        spawnDialog: "군주가 바라는 홍원은, 아씨가 바라는 홍원과 그 끝에서나마 닮아있더구료. 그 길이 피로 점철되어 있더라도⋯ 나는 미처 피어나지 못한 아씨의 꿈을 대신 이루려 하오. 그러니 아씨⋯ 이 못난 호위를⋯ 부디 용서치 마시게."
+    },
     {
         name: "[ LCB 수감자 ] 파우스트",
         image: "images/Faust/기본파우.png",
@@ -168,48 +182,48 @@ const identities = [
     },
     {
         name: "[ LCB 수감자 ] 돈키호테",
-        image: "images/DON QUIXOTE/기본돈키.png",
+        image: "images/Don Quixote/기본돈키.png",
         grade: 1,
         isWalpurgis: false
         
     },
     {
         name: "[ 남부 시 협회 5과 부장 ] 돈키호테",
-        image: "images/DON QUIXOTE/시돈키.png",
+        image: "images/Don Quixote/시돈키.png",
         grade: 2,
         isWalpurgis: false
  
     },
     {
         name: "[ N사 중간 망치 ] 돈키호테",
-        image: "images/DON QUIXOTE/N돈.png",
+        image: "images/Don Quixote/N돈.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 로보토미 E.G.O::초롱 ] 돈키호테",
-        image: "images/DON QUIXOTE/초돈.png",
+        image: "images/Don Quixote/초돈.png",
         grade: 2,
         isWalpurgis: true
 
     },
     {
         name: "[ 검계 살수 ] 돈키호테",
-        image: "images/DON QUIXOTE/검돈.png",
+        image: "images/Don Quixote/검돈.png",
         grade: 2,
         isWalpurgis: false
 
     },
     {
         name: "[ W사 3등급 정리 요원 ] 돈키호테",
-        image: "images/DON QUIXOTE/w돈.png",
+        image: "images/Don Quixote/w돈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "승객 여러분 안녕하시오!!! 내. 가. 도착하였네!!!"
     },
     {
         name: "[ 남부 섕크 협회 5과 부장 ] 돈키호테",
-        image: "images/DON QUIXOTE/섕돈.png",
+        image: "images/Don Quixote/섕돈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "자아! 그대가 나와 결투할 자인가?"
@@ -217,7 +231,7 @@ const identities = [
     },
     {
         name: "[ 중지 작은 아우 ] 돈키호테",
-        image: "images/DON QUIXOTE/중돈.png",
+        image: "images/Don Quixote/중돈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "돈키호테요! 중지의 작은 아우이자, 작은 형님의 든든한 수하! 잘 부탁하네!"
@@ -225,7 +239,7 @@ const identities = [
     },
     {
         name: "[ T사 3등급 징수직 직원 ] 돈키호테",
-        image: "images/DON QUIXOTE/T돈.png",
+        image: "images/Don Quixote/T돈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "아~ 실례하겠네. 본인은 T사 3등급 직원으로 시간 징수를 맡고 있는 몸일세.\n왜 왔는지는, 알고 있겠지?"
@@ -233,7 +247,7 @@ const identities = [
     },
     {
         name: "[ 라만차랜드 실장 ] 돈키호테",
-        image: "images/DON QUIXOTE/실돈.png",
+        image: "images/Don Quixote/실돈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "가족의 관리는 차질이 없을 겁니다. ...당신이 내팽개친 것을 돌보는 것이 저의 몫이었을 테니."
@@ -241,54 +255,61 @@ const identities = [
     },
     {
         name: "[ 동부 섕크 협회 3과 ] 돈키호테",
-        image: "images/DON QUIXOTE/동섕돈.png",
+        image: "images/Don Quixote/동섕돈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "음식이 좀 슴슴한가 했더니~ 이런 난장판이라는 조미료를 준비해 둘 줄은 본인이 미처 몰랐군!"
 
     },
     {
+        name: "[ 로보토미 E.G.O::사랑과 증오의 이름으로 ] 돈키호테",
+        image: "images/Don Quixote/증여돈.png",
+        grade: 3,
+        isWalpurgis: true,
+        spawnDialog: "보시게! 사랑과 평화를 수호한 자들의 이야기가 여기에 적혀있지… 후후, 바로 우리 마법소녀들 같지 않은가!"
+    },
+    {
         name: "[ LCB 수감자 ] 료슈",
-        image: "images/Ryoshu/기본료슈.png",
+        image: "images/Ryōshū/기본료슈.png",
         grade: 1,
         isWalpurgis: false
 
     },
     {
         name: "[ 남부 세븐 협회 6과 ] 료슈",
-        image: "images/Ryoshu/세븐료슈.png",
+        image: "images/Ryōshū/세븐료슈.png",
         grade: 2,
         isWalpurgis: false
 
     },
     {
         name: "[ LCCB 대리 ] 료슈",
-        image: "images/Ryoshu/LCCB료슈.png",
+        image: "images/Ryōshū/LCCB료슈.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 남부 리우 협회 4과 ] 료슈",
-        image: "images/Ryoshu/리우료슈.png",
+        image: "images/Ryōshū/리우료슈.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 20구 유로지비 ] 료슈",
-        image: "images/Ryoshu/유료슈.png",
+        image: "images/Ryōshū/유료슈.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 흑운회 와카슈 ] 료슈",
-        image: "images/Ryoshu/흑슈.png",
+        image: "images/Ryōshū/흑슈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "거슬리는 게 있다면… 난 그림자조차 베어버려."
     },
     {
         name: "[ 료.고.파. 주방장 ] 료슈",
-        image: "images/Ryoshu/료료슈.png",
+        image: "images/Ryōshū/료료슈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "왔나? 파이 하나 먹고 갈래?"
@@ -296,107 +317,121 @@ const identities = [
     },
     {
         name: "[ W사 3등급 정리 요원 ] 료슈",
-        image: "images/Ryoshu/w료슈.png",
+        image: "images/Ryōshū/w료슈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "어이가 없군. 병.솔.이나 하고 있으라니."
     },
     {
         name: "[ 에드가 가문 치프 버틀러 ] 료슈",
-        image: "images/Ryoshu/넬슈.png",
+        image: "images/Ryōshū/넬슈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "신.정. 그렇게 해서 버틀러라고 말할 수 있겠나? 나와, 내가 보여주지. 신속하고, 정확하게…"
     },
     {
         name: "[ 로보토미 E.G.O::적안 · 참회 ] 료슈",
-        image: "images/Ryoshu/로료슈.png",
+        image: "images/Ryōshū/로료슈.png",
         grade: 3,
         isWalpurgis: true,
         spawnDialog: "이제야 좀 마주볼 만한 눈빛이 됐군. 그래, 난 네놈의 사냥감이 아니다."
     },
     {
         name: "[ 흑수 - 묘 ] 료슈",
-        image: "images/Ryoshu/흑슈.png",
+        image: "images/Ryōshū/흑슈.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "아직 정해진 시기가 되지 않았으니... 이 고. 담. 정도는 끝까지 태워도 되겠지."
     },
+    { 
+        name: "[ N사 E.G.O::경멸, 경외 ] 료슈",
+        image: "images/Ryōshū/경경슈.png",
+        grade: 3,
+        isWalpurgis: false,
+        spawnDialog: "차라리 선 채로 죽어라. 네놈의 추한 시선이 가진 신선도가… 시시각각 떨어지고 있으니까."
+    },
     {
         name: "[ LCB 수감자 ] 뫼르소",
-        image: "images/MEURSAULT/기본뫼.png",
+        image: "images/Meursault/기본뫼.png",
         grade: 1,
         isWalpurgis: false
 
     },
     {
         name: "[ 남부 리우 협회 6과 ] 뫼르소",
-        image: "images/MEURSAULT/리우뫼.png",
+        image: "images/Meursault/리우뫼.png",
         grade: 2,
         isWalpurgis: false
 
     },
     {
         name: "[ 장미스패너 공방 해결사 ] 뫼르소",
-        image: "images/MEURSAULT/장미뫼.png",
+        image: "images/Meursault/장미뫼.png",
         grade: 2,
         isWalpurgis: false
 
     },
     {
         name: "[ 중지 작은 아우 ] 뫼르소",
-        image: "images/MEURSAULT/중뫼.png",
+        image: "images/Meursault/중뫼.png",
         grade: 2,
         isWalpurgis: false
 
     },
     {
         name: "[ 데드레빗츠 보스 ] 뫼르소",
-        image: "images/MEURSAULT/데뫼.png",
+        image: "images/Meursault/데뫼.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ W사 2등급 정리 요원 ] 뫼르소",
-        image: "images/MEURSAULT/w뫼.png",
+        image: "images/Meursault/w뫼.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "목적지를 말씀해주신다면, 안내해드리겠습니다."
     },
     {
         name: "[ N사 큰 망치 ] 뫼르소",
-        image: "images/MEURSAULT/N뫼.png",
+        image: "images/Meursault/N뫼.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "쥐는 자의 망치는 이곳에 있나니."
     },
     {
         name: "[ R사 제 4무리 코뿔소팀 ] 뫼르소",
-        image: "images/MEURSAULT/코뫼.png",
+        image: "images/Meursault/코뫼.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "준비되었습니다. 제가 앞장서도록 하죠."
     },
     {
         name: "[ 검계 우두머리 ] 뫼르소",
-        image: "images/MEURSAULT/검뫼.png",
+        image: "images/Meursault/검뫼.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "착수하지 않는 겁니까. 음. 돌을 던질 수밖에 없는 형국이군요, 우리는."
     },
     {
         name: "[ 남부 디에치 협회 4과 부장 ] 뫼르소",
-        image: "images/MEURSAULT/디뫼.png",
+        image: "images/Meursault/디뫼.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "음, 이번 야간자율학습은 누구도 빠지지 않았군. 휘발된 지식을 다시 채우는 것도 좋지만\n새로운 지식을 배우는 것도 잊지 말도록."
     },
     {
         name: "[ 서부 섕크 협회 3과 ] 뫼르소",
-        image: "images/MEURSAULT/섕뫼.png",
+        image: "images/Meursault/섕뫼.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "금일 인터뷰는 여기까지 받겠습니다. 자세한 것은 서부 섕크 협회 홍보부로."
+    },
+    {
+        name: "[ 엄지 카포 IIII ] 뫼르소",
+        image: "images/Meursault/카포뫼.png",
+        grade:3,
+        isWalpurgis: false,
+        spawnDialog: "세 번은 곱씹어보고 내게 말 붙이길 권장하지. 혓바닥을 잡아 뜯는 건 오늘은 그만 하고 싶군."
     },
     {
         name: "[ LCB 수감자 ] 홍루",
@@ -473,159 +508,173 @@ const identities = [
         name: "[ R사 제 4무리 순록팀 ] 홍루",
         image: "images/Hong Lu/R홍루.png",
         grade: 3,
-        isWalpurgis: true,
+        isWalpurgis: false,
         spawnDialog: "하... 이번엔 순록이 가장 먼저 투입되는 건가? 토끼와 코뿔소에게 빨리 오지 않으면 뜯을 풀이 없을 거라고 전해주실래요?"
     },
     {
+        name: "[ 홍원 군주 ] 홍루",
+        image: "images/Hong Lu/군루.png",
+        grade:3,
+        isWalpurgis: false,
+        spawnDialog: "홍원의 가장 높은 곳에선… 대관원이 이렇게 보이는군요? 후후, 이제… 겉치레는 그만두도록 하지."
+    },
+    {
         name: "[ LCB 수감자 ] 히스클리프",
-        image: "images/HEATHCLIFF/기본히스.png",
+        image: "images/Heathcliff/기본히스.png",
         grade: 1,
         isWalpurgis: false
     },
     {
         name: "[ 남부 시 협회 5과 ] 히스클리프",
-        image: "images/HEATHCLIFF/시히스.png",
+        image: "images/Heathcliff/시히스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ N사 작은 망치 ] 히스클리프",
-        image: "images/HEATHCLIFF/N히스.png",
+        image: "images/Heathcliff/N히스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 남부 세븐 협회 4과 ] 히스클리프",
-        image: "images/HEATHCLIFF/세븐히스.png",
+        image: "images/Heathcliff/세븐히스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 멀티크랙 사무소 해결사 ] 히스클리프",
-        image: "images/HEATHCLIFF/멀티히스.png",
+        image: "images/Heathcliff/멀티히스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ R사 제 4무리 토끼팀 ] 히스클리프",
-        image: "images/HEATHCLIFF/R히스.png",
+        image: "images/Heathcliff/R히스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "깡총깡총… 뛰면서… 토끼가 왔다. 다 쳐부수러!"
     },
     {
         name: "[ 로보토미 E.G.O 여우비 ] 히스클리프",
-        image: "images/HEATHCLIFF/여히스.png",
+        image: "images/Heathcliff/여히스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "…저리 가라. 괜히 와서 들쑤시지 마."
     },
     {
         name: "[ 피쿼드호 작살잡이 ] 히스클리프",
-        image: "images/HEATHCLIFF/퀴히스.png",
+        image: "images/Heathcliff/퀴히스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "밧줄, 꽉 잡아라. …가라앉기 싫으면."
     },
     {
         name: "[ 남부 외우피 협회 3과 ] 히스클리프",
-        image: "images/HEATHCLIFF/외히스.png",
+        image: "images/Heathcliff/외히스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "그럼, 지금부터 상호 입회 하의 계약 검토를 진행하겠다.\n헛짓거리는 하지 말자고, 우리."
     },
     {
         name: "[ 와일드헌트 ] 히스클리프",
-        image: "images/HEATHCLIFF/와히스.png",
+        image: "images/Heathcliff/와히스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "다시 돌아왔다. 캐서린과...그 찢어 발겨놓을 저택 놈들을 마주하러."
     },
     {
         name: "[ 마침표 사무소 해결사 ] 히스클리프",
-        image: "images/HEATHCLIFF/탕히스.png",
+        image: "images/Heathcliff/탕히스.png",
         grade: 3,
         isWalpurgis: true,
         spawnDialog: "탄 일발 장전. 탄환은… 로직 아틀리에제 고속분쇄탄. 좋아, 저격 준비 끝."
     },
     {
         name: "[ 흑운회 와카슈 ] 히스클리프",
-        image: "images/HEATHCLIFF/흑히스.png",
+        image: "images/Heathcliff/흑히스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "조직끼리 모여서 한다는 게 이딴 시시한 회의라니… 대체 결전은 언제 하는 건데?"
     },
     {
         name: "[ LCB 수감자 ] 이스마엘",
-        image: "images/ISMAEL/기본이스.png",
+        image: "images/Ishmael/기본이스.png",
         grade: 1,
         isWalpurgis: false
     },
     {
         name: "[ 남부 시 협회 5과 ] 이스마엘",
-        image: "images/ISMAEL/시이스.png",
+        image: "images/ishmael/시이스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ LCCB 대리 ] 이스마엘",
-        image: "images/ISMAEL/대리이스.png",
+        image: "images/ishmael/대리이스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 로보토미 E.G.O 출렁임 ] 이스마엘",
-        image: "images/ISMAEL/출렁임이스.png",
+        image: "images/ishmael/출렁임이스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 에드가 가문 버틀러 ] 이스마엘",
-        image: "images/ISMAEL/버이스.png",
+        image: "images/ishmael/버이스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ R사 제 4무리 순록팀 ] 이스마엘",
-        image: "images/ISMAEL/순록이스.png",
+        image: "images/ishmael/순록이스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "후, 복잡한 건 생략하죠. 제가 뭘 하면 되나요?"
     },
     {
         name: "[ 남부 리우 협회 4과 ] 이스마엘",
-        image: "images/ISMAEL/리우이스.png",
+        image: "images/ishmael/리우이스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "저를 부르셨나요? 앗 뜨… 네, 무슨 일이죠?"
     },
     {
         name: "[ 어금니 보트 센터 해결사 ] 이스마엘",
-        image: "images/ISMAEL/어금니이스.png",
+        image: "images/ishmael/어금니이스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "하, 가까이 오지 마세요. 아직 잡아야 하는 게들이 산더미니까. 그리고… 게 내장 묻을 수도 있어요."
     },
     {
         name: "[ 피쿼드호 선장 ] 이스마엘",
-        image: "images/ISMAEL/선장이스.png",
+        image: "images/ishmael/선장이스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "승선을 환영한다, 신참. 튼튼한 몸뚱아리는 챙겨왔겠지!"
     },
     {
         name: "[ 서부 츠바이 협회 3과 ] 이스마엘",
-        image: "images/ISMAEL/츠이스.png",
+        image: "images/ishmael/츠이스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "떠들지 말고 줄 똑바로 맞춰 서세요. 아침 조회부터 한소리 듣는 건 질색이라서요."
     },
     {
         name: "[ 흑운회 부조장 ] 이스마엘",
-        image: "images/ISMAEL/흑이스.png",
+        image: "images/ishmael/흑이스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "용무가 있다면 조금 이따 오시지요. 칼날을 정돈하는 시간을 방해받고 싶진 않으니."
+    },
+    {
+        name: "[ 가주 후보 ] 이스마엘",
+        image: "images/Ishmael/가주이스.png",
+        grade:3,
+        isWalpurgis: false,
+        spawnDialog: "끝내 가을 버텨낼 꽃 없다더니, 어찌 된 일인지 홍원은 변한 게 하나도 없네요. 아, 길은 예전 같지 않으려나."
     },
     {
         name: "[ LCB 수감자 ] 로쟈",
@@ -699,7 +748,7 @@ const identities = [
         isWalpurgis: false,
         spawnDialog: "라만차랜드의 카니발에 오신 걸 환영합니다.\n…끝없는 퍼레이드를, 함께해주시겠나요?"
     },
-        {
+    {
         name: "[ 흑수 - 사 ] 로쟈",
         image: "images/Rodion/흑수로쟈.png",
         grade: 3,
@@ -707,154 +756,182 @@ const identities = [
         spawnDialog: "시키는 임무도 다 했어... 충의를 다했는데... 어째서... 내가 아니야?"
     },
     {
+        name: "[ 로보토미 E.G.O::눈물로 벼려낸 검 ] 로쟈",
+        image: "images/Rodion/절기로쟈.png",
+        grade: 3,
+        isWalpurgis: true,
+        spawnDialog: "내게 남은 건 너를 처음으로 담당했다는 볼품없는 긍지밖에 없는데… 결국 선택받는 건… 그쪽이야?"
+    },
+    {
         name: "[ LCB 수감자 ] 싱클레어",
-        image: "images/SINCLAIR/기본싱클.png",
+        image: "images/Sinclair/기본싱클.png",
         grade: 1,
         isWalpurgis: false
     },
     {
         name: "[ 남부 츠바이 협회 6과 ] 싱클레어",
-        image: "images/SINCLAIR/츠싱클.png",
+        image: "images/Sinclair/츠싱클.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 마리아치 보스 ] 싱클레어",
-        image: "images/SINCLAIR/마리아치싱클.png",
+        image: "images/Sinclair/마리아치싱클.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 로보토미 E.G.O 홍적 ] 싱클레어",
-        image: "images/SINCLAIR/홍적싱클.png",
+        image: "images/Sinclair/홍적싱클.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 어금니 보트 센터 해결사 ] 싱클레어",
-        image: "images/SINCLAIR/어금니싱클.png",
+        image: "images/Sinclair/어금니싱클.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 서부 츠바이 협회 3과 ] 싱클레어",
-        image: "images/SINCLAIR/서부츠바이싱클.png",
+        image: "images/Sinclair/서부츠바이싱클.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 검계 살수 ] 싱클레어",
-        image: "images/SINCLAIR/검싱.png",
+        image: "images/Sinclair/검싱.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "제가… 무엇을 베면 되는 거죠?"
     },
     {
         name: "[ 쥐어들 자 ] 싱클레어",
-        image: "images/SINCLAIR/쥐싱.png",
+        image: "images/Sinclair/쥐싱.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "전부, 불태울 거야… 역겨운 내 삶까지도."
     },
     {
         name: "[ 남부 섕크 협회 4과 부장 ] 싱클레어",
-        image: "images/SINCLAIR/섕싱.png",
+        image: "images/Sinclair/섕싱.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "어, 앗! 죄송해요! 너, 너무 과했나…?!"
     },
     {
         name: "[ 새벽 사무소 해결사 ] 싱클레어",
-        image: "images/SINCLAIR/필싱.png",
+        image: "images/Sinclair/필싱.png",
         grade: 3,
         isWalpurgis: true,
         spawnDialog: "손이 가끔씩 떨릴 때가 있는데, 겁쟁이처럼 보이지 않았으면\n좋겠네요."
     },
     {
         name: "[ 북부 제뱌찌 협회 3과 ] 싱클레어",
-        image: "images/SINCLAIR/제싱.png",
+        image: "images/Sinclair/제싱.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "이건 이거랑 묶어서 같이 배송하고… 경로 확인한 다음에...\n이, 이번 집화처리는 왜 이렇게 복잡한 거예요?"
     },
     {
+        name: "[ 동부 엄지 솔다토 II ] 싱클레어",
+        image: "images/Sinclair/솔다싱.png",
+        grade: 3,
+        isWalpurgis: false,
+        spawnDialog: "명령은 경청하고 있어요. 그저… 감히 상급자와 눈이 맞지 않도록 시선을 아래로 둘 뿐."
+    },
+    {
+        name: "[ 흑수 - 유 ] 싱클레어",
+        image: "images/Sinclair/유싱.png",
+        grade: 3,
+        isWalpurgis: false,
+        spawnDialog: "주군께서 계명을 허락하셨어요. 마침내… 홍원에 드글거리는 해충을 꿰찌르고, 후벼팔 시간이 찾아온 거죠."
+    },
+    {
         name: "[ LCB 수감자 ] 오티스",
-        image: "images/OTIS/기본오티스.png",
+        image: "images/Outis/기본오티스.png",
         grade: 1,
         isWalpurgis: false
     },
     {
         name: "[ 검계 살수 ] 오티스",
-        image: "images/OTIS/검티스.png",
+        image: "images/Outis/검티스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ G사 부장 ] 오티스",
-        image: "images/OTIS/G티스.png",
+        image: "images/Outis/G티스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 남부 섕크 협회 4과 ] 오티스",
-        image: "images/OTIS/섕티스.png",
+        image: "images/Outis/섕티스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 약지 점묘파 스튜던트 ] 오티스",
-        image: "images/OTIS/약티스.png",
+        image: "images/Outis/약티스.png",
         grade: 2,
         isWalpurgis: false
     },
     {
         name: "[ 남부 세븐 협회 6과 부장 ] 오티스",
-        image: "images/OTIS/세티스.png",
+        image: "images/Outis/세티스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "음, 오티스다. 찾아온 이유라도 있나?"
     },
     {
         name: "[ 어금니 사무소 해결사 ] 오티스",
-        image: "images/OTIS/어금니오티스.png",
+        image: "images/Outis/어금니오티스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "아… 무슨 일이지? 머리 울리니까, 조금 천천히 말해줬으면 좋겠어."
     },
     {
         name: "[ 로보토미 E.G.O::마탄 ] 오티스",
-        image: "images/OTIS/마탄오티스.png",
+        image: "images/Outis/마탄오티스.png",
         grade: 3,
         isWalpurgis: true,
         spawnDialog: "내 앞에 서지 말도록. 악마가 깃든 탄환의 과녁 중 하나가\n되고 싶은 게 아니라면."
     },
     {
         name: "[ 워더링하이츠 치프 버틀러 ] 오티스",
-        image: "images/OTIS/버틀러오티스.png",
+        image: "images/Outis/버틀러오티스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "신발의 흙은 제대로 터셨습니까? 부디 당부드리건대, 이 저택에서\n제 허락 없이 가구 하나 함부로 건드시지 않는 편이 좋을 겁니다."
     },
     {
         name: "[ W사 3등급 정리 요원 팀장 ] 오티스",
-        image: "images/OTIS/W티스.png",
+        image: "images/Outis/W티스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "열차 정돈을 시작한다. 승객분들이 모두 제자리에\n착석할 수 있도록."
     },
     {
         name: "[ 라만차랜드 이발사 ] 오티스",
-        image: "images/OTIS/혈티스.png",
+        image: "images/Outis/혈티스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "잘 왔군. 이제 진짜 치장이란 게 무엇인지 직접 보여주도록 하지… \n기대하도록."
     },
     {
         name: "[ 흑수 - 묘 ] 오티스",
-        image: "images/OTIS/흑티스.png",
+        image: "images/Outis/흑티스.png",
         grade: 3,
         isWalpurgis: false,
         spawnDialog: "토끼에게 붙을 이름은 없다. 나는 그저, 아무것도 아닌\n그림자 속 짐승일 뿐이니."
+    },
+    {
+        name: "[ T사 3등급 강력징수직 직원 ] 오티스",
+        image: "images/Outis/T티스.png",
+        grade: 3,
+        isWalpurgis: false,
+        spawnDialog: "변론은 31초. 기준은 T사 중앙 시계탑을 기준. 그 이상은 허락하지 않겠다."
     },
     {
         name: "[ LCB 수감자 ] 그레고르",
@@ -1365,8 +1442,8 @@ function removeCover(cover) {
 }
 
 function getSymbolName(identityName) {
-    const inmateNames = ["이상", "로쟈", "그레고르", "파우스트", "싱클레어", "돈키호테", "료슈", "뫼르소", "홍루", "오티스", "이스마엘", "히스클리프"];
-    return inmateNames.find(name => identityName.includes(name));
+    const sinnerNames = ["이상", "로쟈", "그레고르", "파우스트", "싱클레어", "돈키호테", "료슈", "뫼르소", "홍루", "오티스", "이스마엘", "히스클리프"];
+    return sinnerNames.find(name => identityName.includes(name));
 }
 
 function createIdentityNameBox(identity) {
@@ -1389,21 +1466,21 @@ function createIdentityNameBox(identity) {
     const textContainer = document.createElement("div");
     textContainer.classList.add("identity-text");
     
-    const { title, inmate } = splitIdentityName(identity.name);
+    const { title, sinner } = splitIdentityName(identity.name);
     
     const nameText = document.createElement("div");
     nameText.textContent = title;
     nameText.classList.add("identity-title");
     
-    const inmateText = document.createElement("div");
-    inmateText.textContent = inmate;
-    inmateText.classList.add("inmate-name");
+    const sinnerText = document.createElement("div");
+    sinnerText.textContent = sinner;
+    sinnerText.classList.add("sinner-name");
     
-    const inmateColor = getInmateColor(inmate);
-    inmateText.style.backgroundColor = inmateColor;
+    const sinnerColor = getsinnerColor(sinner);
+    sinnerText.style.backgroundColor = sinnerColor;
     
     textContainer.appendChild(nameText);
-    textContainer.appendChild(inmateText);
+    textContainer.appendChild(sinnerText);
     nameBox.appendChild(rankImg);
     nameBox.appendChild(textContainer);
     
@@ -1411,14 +1488,14 @@ function createIdentityNameBox(identity) {
 }
 
 function splitIdentityName(fullName) {
-    const inmateNames = ["이상", "로쟈", "그레고르", "파우스트", "싱클레어", "돈키호테", "료슈", "뫼르소", "홍루", "오티스", "이스마엘", "히스클리프"];
-    let inmate = inmateNames.find(name => fullName.includes(name)) || "알 수 없음";
-    let title = fullName.replace(inmate, "").replace(/\[|\]/g, "").replace(/\s+/g, " ").trim();
-    return { title, inmate };
+    const sinnerNames = ["이상", "로쟈", "그레고르", "파우스트", "싱클레어", "돈키호테", "료슈", "뫼르소", "홍루", "오티스", "이스마엘", "히스클리프"];
+    let sinner = sinnerNames.find(name => fullName.includes(name)) || "알 수 없음";
+    let title = fullName.replace(sinner, "").replace(/\[|\]/g, "").replace(/\s+/g, " ").trim();
+    return { title, sinner };
 }
 
-function getInmateColor(inmate) {
-    const inmateColors = {
+function getsinnerColor(sinner) {
+    const sinnerColors = {
         "히스클리프": "#4e3076",
         "오티스": "#8b9c15",
         "싱클레어": "#325339",
@@ -1432,7 +1509,7 @@ function getInmateColor(inmate) {
         "로쟈": "#820000",
         "이상": "#d4e1e8"
     };
-    return inmateColors[inmate] || "#FFFFFF";
+    return sinnerColors[sinner] || "#FFFFFF";
 }
 
 function revealAll() {
